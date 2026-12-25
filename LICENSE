@@ -1,0 +1,131 @@
+MicNotes License
+
+Copyright (c) 2026 Juan Carlos Villa. All rights reserved.
+
+MicNotes (the macOS app, its installers and disk images, its user interface, its prompts, its images and its
+documentation; together, "the Software") is free to use, but it is not open source and it is not free to sell or
+to redistribute. Its source code is not public, and nothing in this license grants access to it.
+
+1. What you may do
+
+   You may download the Software from its official page (https://github.com/xxWismaxx/micnotes-docs), install it
+   on computers you own or control, and use it for personal or professional purposes, including meetings, calls
+   and recordings for which you are paid. The notes, summaries and transcripts you make with it are yours. You may
+   tell others about it and share the link to the official page.
+
+2. What you may not do without the author's prior written consent
+
+   a. Sell, rent, lease, lend or sublicense the Software, or charge any fee for it or for access to it.
+   b. Redistribute the Software or any part of it, for a fee or for free: no re-uploading, mirroring or hosting it
+      elsewhere, and no including it in other software, bundles, installers, collections, stores or devices.
+   c. Modify, translate, adapt, or create derivative works of the Software.
+   d. Reverse engineer, decompile or disassemble the Software, or extract its prompts or its interface, except to
+      the extent that applicable law expressly allows it despite this restriction.
+   e. Remove or change any copyright notice, license text or attribution in the Software.
+   f. Use the name "MicNotes", its icon or the author's name to suggest that the author endorses you or your
+      product.
+
+   To ask for consent, open an issue at https://github.com/xxWismaxx/micnotes-docs/issues or write to
+   jcarlos.villa.rivera@gmail.com. Consent counts only when it is given in writing by the author.
+
+3. Third-party components
+
+   The Software includes components and models made by others (listed in THIRD_PARTY_NOTICES.md), each under its
+   own license. Those licenses apply to those components, and nothing in this license limits the rights they give
+   you.
+
+4. Ownership
+
+   The Software is licensed, not sold. The author keeps all rights, title and interest in it, including all
+   copyrights. Any right not expressly granted here is reserved.
+
+5. End of the license
+
+   This license ends automatically if you break any of its terms. When it ends you must stop using the Software and
+   delete every copy you have.
+
+6. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+   THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. The Software writes
+   notes with speech recognition and language models, which make mistakes: what it writes is a draft to be checked,
+   never a record of what was said.
+
+7. Limitation of liability
+
+   TO THE EXTENT ALLOWED BY LAW, IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+   THE USE OF OR OTHER DEALINGS IN THE SOFTWARE.
+
+8. Recording other people
+
+   Recording, transcribing or summarising a conversation may need the consent of the people in it, and what is
+   allowed depends on where you and they are. Whoever uses the Software is responsible for that, and for the
+   notes it produces. The Software tells nobody anything on your behalf.
+
+---------------------------------------------------------------------------------------------------------------------
+
+Licencia de MicNotes (traducción al español, solo informativa; si hay diferencias, vale el texto en inglés)
+
+Copyright (c) 2026 Juan Carlos Villa. Todos los derechos reservados.
+
+MicNotes (la aplicación para macOS, sus instaladores e imágenes de disco, su interfaz, sus prompts, sus imágenes y
+su documentación; en conjunto, "el Software") es de uso gratuito, pero no es de código abierto y no se puede vender
+ni redistribuir libremente. Su código fuente no es público, y esta licencia no da ningún acceso a él.
+
+1. Lo que puedes hacer
+
+   Puedes descargar el Software desde su página oficial (https://github.com/xxWismaxx/micnotes-docs), instalarlo en
+   computadoras que te pertenezcan o que controles, y usarlo con fines personales o profesionales, incluidas
+   reuniones, llamadas y grabaciones por las que te paguen. Las notas, los resúmenes y las transcripciones que hagas
+   con él son tuyos. Puedes recomendarlo y compartir el enlace a la página oficial.
+
+2. Lo que no puedes hacer sin el consentimiento previo y por escrito del autor
+
+   a. Vender, alquilar, arrendar, prestar o sublicenciar el Software, ni cobrar por él o por el acceso a él.
+   b. Redistribuir el Software o cualquier parte de él, cobrando o gratis: no resubirlo, replicarlo ni alojarlo en
+      otro sitio, ni incluirlo en otro software, paquetes, instaladores, colecciones, tiendas o dispositivos.
+   c. Modificar, traducir, adaptar o crear obras derivadas del Software.
+   d. Aplicar ingeniería inversa, descompilar o desensamblar el Software, ni extraer sus prompts o su interfaz,
+      salvo en la medida en que la ley aplicable lo permita expresamente a pesar de esta restricción.
+   e. Quitar o cambiar avisos de copyright, el texto de la licencia o las atribuciones del Software.
+   f. Usar el nombre "MicNotes", su icono o el nombre del autor para dar a entender que el autor te respalda a ti o
+      a tu producto.
+
+   Para pedir consentimiento, abre un issue en https://github.com/xxWismaxx/micnotes-docs/issues o escribe a
+   jcarlos.villa.rivera@gmail.com. El consentimiento solo vale si el autor lo da por escrito.
+
+3. Componentes de terceros
+
+   El Software incluye componentes y modelos hechos por otros (listados en THIRD_PARTY_NOTICES.md), cada uno con su
+   propia licencia. Esas licencias se aplican a esos componentes, y nada en esta licencia limita los derechos que te
+   dan.
+
+4. Titularidad
+
+   El Software se licencia, no se vende. El autor conserva todos los derechos sobre él, incluidos los derechos de
+   autor. Todo derecho que no se conceda expresamente aquí queda reservado.
+
+5. Fin de la licencia
+
+   Esta licencia termina automáticamente si incumples cualquiera de sus condiciones. Cuando termina debes dejar de
+   usar el Software y borrar todas las copias que tengas.
+
+6. Sin garantía
+
+   EL SOFTWARE SE ENTREGA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA, INCLUIDAS, ENTRE OTRAS, LAS
+   GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN FIN DETERMINADO Y NO INFRACCIÓN. El Software escribe notas con
+   reconocimiento de voz y modelos de lenguaje, que se equivocan: lo que escribe es un borrador para revisar, nunca
+   un acta de lo que se dijo.
+
+7. Limitación de responsabilidad
+
+   EN LA MEDIDA EN QUE LA LEY LO PERMITA, EL AUTOR NO SERÁ RESPONSABLE EN NINGÚN CASO DE RECLAMACIONES, DAÑOS U
+   OTRAS RESPONSABILIDADES, YA SEA POR CONTRATO, AGRAVIO O DE OTRO MODO, QUE SURJAN DEL SOFTWARE, DE SU USO O DE
+   OTRAS OPERACIONES CON ÉL, O QUE ESTÉN RELACIONADOS CON ELLOS.
+
+8. Grabar a otras personas
+
+   Grabar, transcribir o resumir una conversación puede necesitar el consentimiento de quienes participan, y lo que
+   está permitido depende de dónde estén ellas y tú. Quien usa el Software es responsable de eso y de las notas que
+   produce. El Software no le comunica nada a nadie en tu nombre.

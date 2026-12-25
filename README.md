@@ -7,9 +7,10 @@
 
 [English](#english) · [Español](#español)
 
-<a href="#-download"><img src="images/download-macos.svg" alt="Coming soon for macOS" height="64"></a>
+<a href="https://github.com/xxWismaxx/micnotes-docs/releases/tag/v0.1.0"><img src="images/download-macos.svg" alt="Download for macOS" height="64"></a>
 
-<sub>En pruebas privadas · macOS 14.2+ · Apple Silicon · Todavía sin descarga pública ([por qué](#-download))</sub>
+<sub>Version 0.1.0 · macOS 14.2+ · Apple Silicon · Free · 4 GB in three parts ([how to join them](#-download) · [cómo unirlas](#-descarga)) ·
+<a href="https://github.com/xxWismaxx/micnotes-docs/releases">All releases</a></sub>
 
 <img src="images/reunion.png" alt="MicNotes during a meeting: the live summary, the points and the transcript" width="900">
 
@@ -115,14 +116,23 @@ rate counts every word, including the fillers and crosstalk of a real meeting.
 
 ### 📥 Download
 
-**There is no public download yet.** MicNotes is in private testing.
+Needs a Mac with **Apple Silicon** and **macOS 14.2 or later** (the Spanish subtitles need macOS 26), and about
+**9 GB** free while you install: 4 GB for the download and 4.5 GB for the app.
 
-The app carries its models inside, so the disk image weighs about 4 GB, and a file attached to a GitHub release can
-weigh at most 2 GB. Until the models are downloaded on first run instead, there is nothing here to download. When
-there is, it will be on this page and in [Releases](https://github.com/xxWismaxx/micnotes-docs/releases).
+The models travel inside the app, so the disk image weighs 4 GB. GitHub takes at most 2 GB per file, so it comes in
+three parts that you join once.
 
-Then it will need a Mac with **Apple Silicon** and **macOS 14.2 or later** (the Spanish subtitles need macOS 26),
-and about **4.5 GB** of disk for the models.
+1. From the [0.1.0 release](https://github.com/xxWismaxx/micnotes-docs/releases/tag/v0.1.0), download `MicNotes-0.1.0.dmg.part1`, `.part2` and `.part3`.
+2. Join them. Open **Terminal** and run:
+   ```sh
+   cd ~/Downloads && cat MicNotes-0.1.0.dmg.part* > MicNotes-0.1.0.dmg
+   ```
+3. Optional, to check that nothing broke on the way: `shasum -a 256 MicNotes-0.1.0.dmg` must print
+   `5cfd6bbe4530df877176f3d07de11cdfe639097aa6bae6469b5c31c31eea8293`.
+4. Open `MicNotes-0.1.0.dmg` and drag **MicNotes** onto **Applications**. You can delete the three parts.
+5. Open MicNotes. The app is not notarized by Apple, so the first time go to **System Settings › Privacy &
+   Security** and click **Open Anyway**.
+6. Pick the app that has your call and allow the audio capture when macOS asks.
 
 ### 💬 Problems and ideas
 
@@ -241,15 +251,23 @@ palabras cuenta todas, incluidas las muletillas y los cruces de una reunión rea
 
 ### 📥 Descarga
 
-**Todavía no hay descarga pública.** MicNotes está en pruebas privadas.
+Necesita una Mac con **Apple Silicon** y **macOS 14.2 o posterior** (los subtítulos en español piden macOS 26), y
+unos **9 GB** libres mientras instalás: 4 GB de la descarga y 4,5 GB de la app.
 
-La app lleva sus modelos adentro, así que la imagen de disco pesa unos 4 GB, y un archivo adjunto a una release de
-GitHub puede pesar como máximo 2 GB. Hasta que los modelos se descarguen la primera vez que abrís la app, no hay
-nada para descargar acá. Cuando lo haya, va a estar en esta página y en
-[Releases](https://github.com/xxWismaxx/micnotes-docs/releases).
+Los modelos viajan dentro de la app, así que la imagen de disco pesa 4 GB. GitHub acepta como máximo 2 GB por
+archivo, así que viene en tres partes que se unen una sola vez.
 
-Entonces va a necesitar una Mac con **Apple Silicon** y **macOS 14.2 o posterior** (los subtítulos en español piden
-macOS 26), y unos **4,5 GB** de disco para los modelos.
+1. Desde la [versión 0.1.0](https://github.com/xxWismaxx/micnotes-docs/releases/tag/v0.1.0), descargá `MicNotes-0.1.0.dmg.part1`, `.part2` y `.part3`.
+2. Unilas. Abrí **Terminal** y ejecutá:
+   ```sh
+   cd ~/Downloads && cat MicNotes-0.1.0.dmg.part* > MicNotes-0.1.0.dmg
+   ```
+3. Opcional, para comprobar que nada se rompió en el camino: `shasum -a 256 MicNotes-0.1.0.dmg` tiene que mostrar
+   `5cfd6bbe4530df877176f3d07de11cdfe639097aa6bae6469b5c31c31eea8293`.
+4. Abrí `MicNotes-0.1.0.dmg` y arrastrá **MicNotes** a **Aplicaciones**. Ya podés borrar las tres partes.
+5. Abrí MicNotes. La app no está notarizada por Apple, así que la primera vez andá a **Ajustes del Sistema ›
+   Privacidad y seguridad** y tocá **Abrir igualmente**.
+6. Elegí la app que tiene tu llamada y permití la captura de audio cuando macOS lo pida.
 
 ### 💬 Problemas e ideas
 
